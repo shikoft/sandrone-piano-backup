@@ -14,4 +14,4 @@ Ba tệp Blender được sao lưu nguyên trạng từ thư mục `Sandrone-Kie
 3. Với model riêng, chọn armature **Sandrone | FK** và chuyển sang **Pose Mode** để xem khung xương.
 
 ## Lưu ý khi chia sẻ
-Giữ repo này ở chế độ **Private**. Hai file có model chứa tài nguyên Sandrone của miHoYo / Genshin Impact (bản chuyển đổi: 观海); điều khoản đi kèm không cho phát hành lại model. Nếu cần gửi link công khai, dùng [repo cảnh không model](https://github.com/shikoft/sandrone-piano-blender).
+ Hai file có model chứa tài nguyên Sandrone của miHoYo / Genshin Impact (bản chuyển đổi: 观海); điều khoản đi kèm không cho phát hành lại model. Nếu cần gửi link công khai, dùng [repo cảnh không model](https://github.com/shikoft/sandrone-piano-blender).
